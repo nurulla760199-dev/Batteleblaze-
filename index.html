@@ -350,6 +350,51 @@
             .hero h1 { font-size: 1.75rem; }
             .stats { grid-template-columns: 1fr; gap: 15px; }
         }
+        @keyframes btnShine {
+            0% { left: -75%; }
+            100% { left: 125%; }
+        }
+        .btn-download-premium {
+            position: relative;
+            overflow: hidden;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 42px;
+            background: linear-gradient(135deg, #ff5500 0%, #ff9900 100%);
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 800;
+            border-radius: 16px;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(255, 85, 0, 0.45), 0 0 20px rgba(255, 170, 0, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-download-premium:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 14px 36px rgba(255, 85, 0, 0.6), 0 0 28px rgba(255, 170, 0, 0.5);
+        }
+        .btn-download-premium::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -75%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255,255,255,0.35), transparent);
+            transform: skewX(-25deg);
+            animation: btnShine 3s infinite;
+        }
+        .btn-download-sub {
+            font-family: sans-serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            opacity: 0.92;
+            margin-top: 4px;
+            letter-spacing: 0.4px;
+        }
     </style>
 </head>
 <body>
@@ -368,13 +413,24 @@
         
         <div class="download-box">
             <!-- NOTE: GitHub par APK upload karne ke baad href mein 'BattleBlaze.apk' ka naam check kar lein -->
-            <a href="https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.10/BattleBlaze.apk" class="btn-download">
-                ⬇️ DOWNLOAD APP NOW
+            <a href="https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.10/BattleBlaze.apk" class="btn-download-premium">
+                <span>🤖 DOWNLOAD APP NOW</span>
+                <span class="btn-download-sub">Safe &amp; Verified APK • Instant Install</span>
             </a>
             <div class="app-meta">
                 <span>✔ 100% Safe & Anti-Cheat</span> • Size: 43.7 MB • Android 7.0+
             </div>
         </div>
+
+            
+        <!-- Downloads Counter & Player Reviews (Easy to edit) -->
+        <div style="margin: 40px auto; max-width: 900px; text-align: center;">
+            <div style="display: inline-block; background: rgba(255, 85, 0, 0.12); border: 1px solid rgba(255, 85, 0, 0.35); border-radius: 14px; padding: 16px 32px; margin-bottom: 28px;">
+                <div style="font-family: 'Orbitron', sans-serif; font-size: 2rem; font-weight: 800; color: #ffaa00;">1,250+</div>
+                <div style="color: var(--text-muted); font-size: 0.85rem; margin-top: 4px;">Total App Downloads &amp; Active Players</div>
+            </div>
+            
+    
 
         <div class="stats">
             <div class="stat-item">
@@ -389,16 +445,7 @@
                 <h3>100% Fair</h3>
                 <p>No Hackers / Strict Rules</p>
             </div>
-        </div>
-    
-        <!-- Downloads Counter & Player Reviews (Easy to edit) -->
-        <div style="margin: 40px auto; max-width: 900px; text-align: center;">
-            <div style="display: inline-block; background: rgba(255, 85, 0, 0.12); border: 1px solid rgba(255, 85, 0, 0.35); border-radius: 14px; padding: 16px 32px; margin-bottom: 28px;">
-                <div style="font-family: 'Orbitron', sans-serif; font-size: 2rem; font-weight: 800; color: #ffaa00;">1,250+</div>
-                <div style="color: var(--text-muted); font-size: 0.85rem; margin-top: 4px;">Total App Downloads &amp; Active Players</div>
-            </div>
-            
-    </section>
+        </div></section>
 
     <!-- Features Section -->
     <section class="section">
@@ -474,7 +521,7 @@
             <h3>Koi Help Chahiye? Direct Support Se Baat Karein</h3>
             <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 6px;">Match updates, Room ID alerts aur 24/7 customer support ke liye hamara official Telegram channel join karein.</p>
             <!-- Yahan apna Telegram link daalein -->
-            <a href="https://t.me/battleblaze_official" target="_blank" class="btn-tg">📲 Join Official Telegram</a>
+            <a href="https://t.me/Batteleblazebot" target="_blank" class="btn-tg">📲 Official Telegram Support</a>
         </div>
     </section>
 
@@ -485,7 +532,7 @@
             <a onclick="openModal()">Refund & Fair Play Policy</a>
         </div>
         <p>© 2026 Battle Blaze Esports (battleblaze.online). All Rights Reserved.</p>
-        <p style="font-size: 0.72rem; margin-top: 6px;">Disclaimer: This is an independent esports tournament platform and is not affiliated with Garena International.</p>
+        <p style="font-size: 0.72rem; margin-top: 6px;">Disclaimer: Battle Blaze is an independent community esports tournament platform and is not affiliated with, endorsed, or sponsored by Garena International or Free Fire.</p>
     </footer>
 
     <!-- Terms & Refund Policy Modal -->
@@ -497,6 +544,9 @@
             <p><strong>3. Anti-Cheat Policy:</strong> Kisi bhi tarah ka hack, panel, glitch, ya teaming pakde jaane par account turant ban kar diya jayega aur koi prize nahi milega.</p>
             <p><strong>4. Age Limit:</strong> Yeh platform sirf 18+ skill-based esports players ke liye hai.</p>
             <button class="close-btn" onclick="closeModal()">Samajh Gaya (Close)</button>
+            <p><strong>5. Restricted States:</strong> Assam, Odisha, Telangana, Andhra Pradesh, Nagaland aur Sikkim ke users paid tournaments mein participate nahi kar sakte.</p>
+            <p><strong>6. Skill-Based Gaming &amp; Network Rule:</strong> Battle Blaze 100% skill-based esports platform hai (gambling/betting nahi). Player ke khud ke internet lag, device crash, ya game server issue par entry coins refund nahi honge.</p>
+            <p><strong>7. Privacy &amp; Data Safety:</strong> User ka Name, Email, Free Fire UID aur UPI ID sirf match entry aur prize payout ke liye use hota hai aur kisi third-party ke saath share nahi kiya jata.</p>
         </div>
     </div>
 
