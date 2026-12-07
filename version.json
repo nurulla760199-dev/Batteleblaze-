@@ -1,5 +1,7 @@
 {
-  "version": "1.0.10",
-  "build_number": 30,
+  "version": "1.0.11",
+  "build_number": 31,
+  "whats_new": "Fixed match join Loading freeze, Android 13/14 dark splash screen, and cleaner in-app Rules & Support.",
+  "force_update": false,
   "download_url": "https://nurulla760199-dev.github.io/Batteleblaze-/BattleBlaze.apk"
 }
