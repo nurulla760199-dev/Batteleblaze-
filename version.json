@@ -1,7 +1,7 @@
 {
-  "version": "1.0.16",
-  "build_number": 36,
+  "version": "1.0.17",
+  "build_number": 37,
   "force_update": false,
   "download_url": "https://nurulla760199-dev.github.io/Batteleblaze-/BattleBlaze.apk",
-  "whats_new": "Added Watch Ad (Free Play Coins) button directly on the Wallet screen."
+  "whats_new": "Distinct P (Play), D (Deposit), W (Winning) coin badges on Wallet & Match Cards."
 }
