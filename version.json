@@ -1,7 +1,7 @@
 {
-  "version": "1.0.14",
-  "build_number": 34,
-  "whats_new": "Updated Add Coins preset buttons to clearly show ₹10 (100 coins) to ₹50 (500 coins).",
+  "version": "1.0.15",
+  "build_number": 35,
+  "whats_new": "Added Watch Ad (Free Play Coins) button on Add Coins screen.",
   "force_update": false,
   "download_url": "https://nurulla760199-dev.github.io/Batteleblaze-/BattleBlaze.apk"
 }
