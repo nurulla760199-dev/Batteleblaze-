@@ -1,7 +1,7 @@
 {
-  "version": "1.0.20",
-  "build_number": 40,
+  "version": "1.0.21",
+  "build_number": 41,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.20/BattleBlaze.apk",
-  "whats_new": "Fixed Vivo T4 5G black screen (Impeller disabled) and added 45s Watch Ad cooldown."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.21/BattleBlaze.apk",
+  "whats_new": "Updated Total Balance icon, Gold D badge on Add Coins, and ad on Withdraw."
 }
