@@ -1,7 +1,7 @@
 {
-  "version": "1.0.28",
-  "build_number": 48,
+  "version": "1.0.29",
+  "build_number": 49,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.28/BattleBlaze.apk",
-  "whats_new": "Added daily 15-ad limit, 45s cooldown timer, and improved Watch Ad handling."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.29/BattleBlaze.apk",
+  "whats_new": "New Missions / Free Coins screen with 0/15 Watch Ad tracker and social claim cards."
 }
