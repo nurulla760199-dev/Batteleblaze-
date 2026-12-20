@@ -1,7 +1,7 @@
 {
-  "version": "1.0.31",
-  "build_number": 51,
+  "version": "1.0.32",
+  "build_number": 52,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.31/BattleBlaze.apk",
-  "whats_new": "Updated official social links, slot progress bar, and Min 300 - Max 1000 UPI withdrawal text."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.32/BattleBlaze.apk",
+  "whats_new": "Fixed Upcoming vs Ongoing tabs and set Upcoming as the default middle tab."
 }
