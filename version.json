@@ -1,7 +1,7 @@
 {
-  "version": "1.0.25",
-  "build_number": 45,
+  "version": "1.0.26",
+  "build_number": 46,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.25/BattleBlaze.apk",
-  "whats_new": "Removed top LIVE button on Home Screen and added ID & Password + Gameplay Live buttons on Match Cards."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.26/BattleBlaze.apk",
+  "whats_new": "Added ads on Join, View Result, and Withdraw flows."
 }
