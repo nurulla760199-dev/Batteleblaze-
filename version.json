@@ -1,7 +1,7 @@
 {
-  "version": "1.0.33",
-  "build_number": 53,
+  "version": "1.0.34",
+  "build_number": 54,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.33/BattleBlaze.apk",
-  "whats_new": "Fixed UPI withdrawal limit text to Min 300 - Max 1000 coins."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.34/BattleBlaze.apk",
+  "whats_new": "Added automatic rewarded ad preloading for instant Watch Ad playback."
 }
