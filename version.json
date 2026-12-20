@@ -1,7 +1,7 @@
 {
-  "version": "1.0.27",
-  "build_number": 47,
+  "version": "1.0.28",
+  "build_number": 48,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.27/BattleBlaze.apk",
-  "whats_new": "Prize Pool and Per Kill rewards now appear in green (Win Wallet) for free matches."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.28/BattleBlaze.apk",
+  "whats_new": "Added daily 15-ad limit, 45s cooldown timer, and improved Watch Ad handling."
 }
