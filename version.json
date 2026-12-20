@@ -1,7 +1,7 @@
 {
-  "version": "1.0.36",
-  "build_number": 56,
+  "version": "1.0.37",
+  "build_number": 57,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.36/BattleBlaze.apk",
-  "whats_new": "Fixed ID & Password and Free Join opening a blank gray screen."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.37/BattleBlaze.apk",
+  "whats_new": "Instant Join ad playback with lightweight background preloading."
 }
