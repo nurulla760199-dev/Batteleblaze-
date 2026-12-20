@@ -1,7 +1,7 @@
 {
-  "version": "1.0.26",
-  "build_number": 46,
+  "version": "1.0.27",
+  "build_number": 47,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.26/BattleBlaze.apk",
-  "whats_new": "Added ads on Join, View Result, and Withdraw flows."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.27/BattleBlaze.apk",
+  "whats_new": "Prize Pool and Per Kill rewards now appear in green (Win Wallet) for free matches."
 }
