@@ -1,7 +1,7 @@
 {
-  "version": "1.0.48",
-  "build_number": 68,
+  "version": "1.0.49",
+  "build_number": 69,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.48/BattleBlaze.apk",
-  "whats_new": "Faster ad opening with Unity Ads + AdMob background preloading."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.49/BattleBlaze.apk",
+  "whats_new": "Wallet balance and transactions now refresh immediately after Watch Ad rewards."
 }
