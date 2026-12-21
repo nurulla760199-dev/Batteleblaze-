@@ -1,7 +1,7 @@
 {
-  "version": "1.0.47",
-  "build_number": 67,
+  "version": "1.0.48",
+  "build_number": 68,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.47/BattleBlaze.apk",
-  "whats_new": "Added Loading overlay to Watch Ad & Earn Play Coins in Missions."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.48/BattleBlaze.apk",
+  "whats_new": "Faster ad opening with Unity Ads + AdMob background preloading."
 }
