@@ -1,7 +1,7 @@
 {
-  "version": "1.0.42",
-  "build_number": 62,
+  "version": "1.0.43",
+  "build_number": 63,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.42/BattleBlaze.apk",
-  "whats_new": "Added instant Loading spinner when tapping Join with IGN / UID."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.43/BattleBlaze.apk",
+  "whats_new": "Added 2nd ad on Confirm & Join before tournament registration."
 }
