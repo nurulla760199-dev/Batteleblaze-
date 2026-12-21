@@ -1,7 +1,7 @@
 {
-  "version": "1.0.44",
-  "build_number": 64,
+  "version": "1.0.45",
+  "build_number": 65,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.44/BattleBlaze.apk",
-  "whats_new": "Added Joining match spinner and rewarded ad preload auto-retry."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.45/BattleBlaze.apk",
+  "whats_new": "Linked Gameplay Live button to your official YouTube channel."
 }
