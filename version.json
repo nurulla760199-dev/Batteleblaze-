@@ -1,7 +1,7 @@
 {
-  "version": "1.0.51",
-  "build_number": 71,
+  "version": "1.0.52",
+  "build_number": 72,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.51/BattleBlaze.apk",
-  "whats_new": "Fixed Joining match... spinner hanging with 15s API timeout."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.52/BattleBlaze.apk",
+  "whats_new": "Updated Watch Ad reward to 1 ad = 1 coin."
 }
