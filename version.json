@@ -1,7 +1,7 @@
 {
-  "version": "1.0.50",
-  "build_number": 70,
+  "version": "1.0.51",
+  "build_number": 71,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.50/BattleBlaze.apk",
-  "whats_new": "Fixed Confirm & Join spinner getting stuck after the 2nd ad."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.51/BattleBlaze.apk",
+  "whats_new": "Fixed Joining match... spinner hanging with 15s API timeout."
 }
