@@ -1,7 +1,7 @@
 {
-  "version": "1.0.49",
-  "build_number": 69,
+  "version": "1.0.50",
+  "build_number": 70,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.49/BattleBlaze.apk",
-  "whats_new": "Wallet balance and transactions now refresh immediately after Watch Ad rewards."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.50/BattleBlaze.apk",
+  "whats_new": "Fixed Confirm & Join spinner getting stuck after the 2nd ad."
 }
