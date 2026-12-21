@@ -1,7 +1,7 @@
 {
-  "version": "1.0.43",
-  "build_number": 63,
+  "version": "1.0.44",
+  "build_number": 64,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.43/BattleBlaze.apk",
-  "whats_new": "Added 2nd ad on Confirm & Join before tournament registration."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.44/BattleBlaze.apk",
+  "whats_new": "Added Joining match spinner and rewarded ad preload auto-retry."
 }
