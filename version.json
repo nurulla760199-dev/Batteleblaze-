@@ -1,7 +1,7 @@
 {
-  "version": "1.0.38",
-  "build_number": 58,
+  "version": "1.0.39",
+  "build_number": 59,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.38/BattleBlaze.apk",
-  "whats_new": "Fixed Watch Ad reward callback and 0/15 progress tracking."
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.39/BattleBlaze.apk",
+  "whats_new": "Added Join with IGN / UID option directly in the team popup."
 }
