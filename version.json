@@ -1,7 +1,7 @@
 {
-  "version": "1.0.56",
-  "build_number": 76,
+  "version": "1.0.57",
+  "build_number": 77,
   "force_update": false,
-  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.56/BattleBlaze.apk",
+  "download_url": "https://github.com/nurulla760199-dev/Batteleblaze-/releases/download/v1.0.57/BattleBlaze.apk",
   "whats_new": "Fixed 2nd ad blocking joinTournament() with a 6s load timeout."
 }
