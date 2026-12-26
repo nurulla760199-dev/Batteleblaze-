@@ -347,6 +347,7 @@
         }
 
         @media (max-width: 600px) {
+            nav, header { flex-direction: row !important; flex-wrap: nowrap !important; justify-content: space-between !important; align-items: center !important; }
             .hero h1 { font-size: 1.75rem; }
             .stats { grid-template-columns: 1fr; gap: 15px; }
         }
@@ -528,6 +529,7 @@
     <!-- Footer -->
     <footer>
         <div class="footer-links">
+            <a href="javascript:void(0)" onclick="openModal()">Privacy Policy</a>
             <a onclick="openModal()">Terms & Conditions</a> | 
             <a onclick="openModal()">Refund & Fair Play Policy</a>
         </div>
@@ -543,10 +545,10 @@
             <p><strong>2. Room ID & Password:</strong> Match start hone se 10 minute pehle app ke "My Matches" section mein Room ID aur Password show ho jayega. Samay par join karna player ki zimmedari hai.</p>
             <p><strong>3. Anti-Cheat Policy:</strong> Kisi bhi tarah ka hack, panel, glitch, ya teaming pakde jaane par account turant ban kar diya jayega aur koi prize nahi milega.</p>
             <p><strong>4. Age Limit:</strong> Yeh platform sirf 18+ skill-based esports players ke liye hai.</p>
-            <button class="close-btn" onclick="closeModal()">Samajh Gaya (Close)</button>
-            <p><strong>5. Restricted States:</strong> Assam, Odisha, Telangana, Andhra Pradesh, Nagaland aur Sikkim ke users paid tournaments mein participate nahi kar sakte.</p>
+            <p><strong>5. Restricted States:</strong> Assam, Odisha, Telangana, Andhra Pradesh, Nagaland aur Sikkim ke users paid tournaments mein participate nahi kar sakte, aur yeh rule kisi bhi aise state par lagu hota hai jahan paid contests permitted nahi hain.</p>
             <p><strong>6. Skill-Based Gaming &amp; Network Rule:</strong> Battle Blaze skill-based esports platform hai (gambling/betting nahi). Player ke khud ke internet lag, device crash, ya game server issue par entry coins refund nahi honge.</p>
-            <p><strong>7. Privacy &amp; Data Safety:</strong> User ka Name, Email, Free Fire UID aur UPI ID sirf match entry aur prize payout ke liye use hota hai aur kisi third-party ke saath share nahi kiya jata.</p>
+            <p><strong>7. Privacy &amp; Data Safety:</strong> User ka Name, Email, Free Fire UID aur UPI ID sirf match entry aur prize payout ke liye use hota hai aur kisi third-party ke saath share nahi kiya jata. Basic device aur ad data Google AdMob ads dikhane ke liye use hota hai. Account ya data delete karne ke liye kripya hamare support email par sampark karein.</p>
+            <button class="close-btn" style="margin-top: 16px;" onclick="closeModal()">Samajh Gaya (Close)</button>
         </div>
     </div>
 
